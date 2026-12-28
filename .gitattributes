@@ -1,0 +1,3 @@
+# firmware and web package: exact copies, no line-ending conversion
+*.bin binary
+*.all -text

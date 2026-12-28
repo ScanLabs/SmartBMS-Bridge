@@ -1,4 +1,4 @@
-[DALYBMSWIFI.com](https://dalydmswifi.com) or [SMARTBMS.it](https://smartbms.it) for instructions
+[DALYBMSWIFI.com](https://dalybmswifi.com) or [SMARTBMS.it](https://smartbms.it) for instructions
 
 REMEMBER! Default html USERNAME: **admin** and PASSWORD: **admin!**
 
@@ -7,6 +7,22 @@ SUPPORT on BOTH **[DISCORD](https://discord.com/invite/AypajkSGgQ)** and onsite 
 Step By Step DIY & Configuration Manual @ **[MANUAL](https://www.dalybmswifi.com/build-it/)**
 
 ---
+
+### 3.7.0 released on 27 Dec 2026
+
+* New: installation from the browser over USB, for DALY and JK BMS, with or without OLED display.
+* New: choice of the Wi-Fi network over USB, right after the installation.
+* New: in access point mode the phone can open the main page by itself after joining the Wi-Fi network. If it does not, type the dongle's IP address in the browser.
+* Changed: in access point mode the dongle always gives its own address as gateway.
+* Improved: BMS polling follows a fixed schedule, so delays no longer add up.
+* Improved: Modbus server registers are updated right after each BMS reading.
+* Improved: safer saving of the settings, with a backup copy used if the file is damaged.
+* Fix: incomplete answers from a DALY BMS are now discarded.
+* Fix: MOS commands sent over MQTT in quick succession could give the wrong result. Now the last command wins.
+* Fix: attempts to reconnect to the MQTT broker are now spaced out, so the dongle stays more responsive.
+* Fix: Pushover and PushSafer messages that cannot be sent are queued and sent again, without rebooting.
+* Fix: invalid IP addresses are no longer accepted, plus several fixes on the web pages.
+* Fix: lower memory use and several fixes for conditions that could cause a reboot.
 
 ### 3.6.4 released on 03 Oct 2026
 

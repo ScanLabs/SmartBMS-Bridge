@@ -1,4 +1,11 @@
 # ScanLabs Smart BMS data Extractor aka BMSAssistant
+
+<!-- release:start -->
+**Latest release: 3.7.0** (27 December 2026) - [release notes](releasenote.md)<br>
+**Install from the browser:** https://www.scanlabs.it/install/ssbde/ (Chrome or Edge on a computer)<br>
+**Web sites:** [www.ScanLabs.it](https://www.scanlabs.it) - [SmartBMS.it](https://www.smartbms.it)
+<!-- release:end -->
+
 DALY - JK-PBx / JK-Bx - 100Balance - DALY Clones such as Hi - ALL in ONE Assistant - SMART BMS Data Extractor<br>
 **BUILD YOURSELF** full guide available on /MAKE-IT & DOCS or at http://www.smartbms.it<br>
 **FORUM** on https://dalybmswifi.com/forum
